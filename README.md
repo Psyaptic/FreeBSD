@@ -46,7 +46,7 @@ patches and the userland shims that got the **Unreal Engine 5.8 editor**,
 
 I take on FreeBSD and Linux systems work: kernel and Linux compatibility
 fixes, ports and Poudriere builds, jails, and getting Linux software running
-on FreeBSD. Hire me through [Upwork](<your Upwork profile link>).
+on FreeBSD. Hire me through [Upwork](https://www.upwork.com/freelancers/~019484031a170e89fc?mp_source=share).
 
 ## Licence
 
