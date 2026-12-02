@@ -1,0 +1,25 @@
+[devfsrules_jail_gpu=9]
+# Same starting point as FreeBSD's own jail rulesets: hide everything,
+# then unhide the basics. See "Why four includes" below.
+add include $devfsrules_hide_all
+add include $devfsrules_unhide_basic
+add include $devfsrules_unhide_login
+add include $devfsrules_jail
+
+# NVIDIA driver nodes (nvidiactl, nvidia0, nvidia-modeset)
+add path 'nvidia*' unhide
+
+# DRM nodes (card0, renderD128). A directory and its contents are
+# separate rules: files in a hidden directory stay unreachable.
+add path 'dri' unhide
+add path 'dri/*' unhide
+add path 'drm' unhide
+add path 'drm/*' unhide
+
+# Sound (OSS)
+add path 'dsp*' unhide
+add path 'mixer*' unhide
+
+# Game controllers (evdev)
+add path 'input' unhide
+add path 'input/*' unhide
